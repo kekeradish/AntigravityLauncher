@@ -1,0 +1,8 @@
+# 编译产物（由 GitHub Actions 或本地 build.ps1 生成）
+*.exe
+*.pdb
+*.user
+*.suo
+.vs/
+bin/
+obj/
