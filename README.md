@@ -2,6 +2,12 @@
 
 一款专为 Windows 用户打造的 **Antigravity 极简代理启动器**——无需开启代理软件的全局 TUN 模式，无需修改系统环境变量，也无需对原程序进行 DLL 注入，双击即可自动识别安装目录与本地代理端口并安全启动。
 
+## 界面预览
+
+<p align="center">
+  <img src="./assets/preview.png" alt="AntigravityLauncher 界面预览" width="460" />
+</p>
+
 ## 为什么需要它？
 
 * **不开 TUN 为什么连不上？**  
